@@ -41,11 +41,16 @@ Function 3:
 avg_table_country(dem_data, by_country= TRUE)
 ```
 
-This final one would condense the data, by sorting the data by country and then taking averages of all of the democracy data over the years. 
+This function would condense the data, by sorting the data by country and then taking averages of all of the democracy data over the years. 
 
 
+Function 4:
 
+```{r}
+democracy_index_table()
+```
 
+This function loads the Democracy Index data and creates a formatted table showing countries, years, regions, and Democracy Index scores. The table is arranged from the highest Democracy Index scores to the lowest.
 
 
 
